@@ -39,6 +39,7 @@ public class ModBlocks {
                         .strength(-1.0F, 3600000.0F) // niezniszczalny jak bedrock
                         .noOcclusion()
                         .isViewBlocking((state, level, pos) -> false)
+                        .isSuffocating((state, level, pos) -> false) // brak obrażeń od uduszenia
                 , attribute));
         ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
         return block;
