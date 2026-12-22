@@ -1,0 +1,17 @@
+{
+  "block.fatechaosbarriers.czerwona_bariera": "Czerwona bariera",
+  "block.fatechaosbarriers.zielona_bariera": "Zielona bariera",
+  "block.fatechaosbarriers.zolta_bariera": "Żółta bariera",
+  "block.fatechaosbarriers.niebieska_bariera": "Niebieska bariera",
+  "block.fatechaosbarriers.fioletowa_bariera": "Fioletowa bariera",
+  "block.fatechaosbarriers.biala_bariera": "Biała bariera",
+  "block.fatechaosbarriers.czarna_bariera": "Czarna bariera",
+
+  "attribute.fatechaosbarriers.czerwona_bariera": "Odporność na czerwoną barierę",
+  "attribute.fatechaosbarriers.zielona_bariera": "Odporność na zieloną barierę",
+  "attribute.fatechaosbarriers.zolta_bariera": "Odporność na żółtą barierę",
+  "attribute.fatechaosbarriers.niebieska_bariera": "Odporność na niebieską barierę",
+  "attribute.fatechaosbarriers.fioletowa_bariera": "Odporność na fioletową barierę",
+  "attribute.fatechaosbarriers.biala_bariera": "Odporność na białą barierę",
+  "attribute.fatechaosbarriers.czarna_bariera": "Odporność na czarną barierę"
+}
