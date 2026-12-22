@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="fatechaosbarriers"
+version="1.0.0"
+displayName="Fate & Chaos: Bariery"
+authors="FateChaos"
+description='''
+Adds 7 colored barrier blocks. Each barrier is unbreakable in survival and can be passed through
+if the player has the corresponding attribute set to 1.0.
+'''
+
+[[dependencies.fatechaosbarriers]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.fatechaosbarriers]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.20.2)"
+    ordering="NONE"
+    side="BOTH"
