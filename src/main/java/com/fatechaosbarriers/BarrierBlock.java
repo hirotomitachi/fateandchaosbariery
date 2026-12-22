@@ -3,6 +3,7 @@ package com.fatechaosbarriers;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.ai.attributes.Attribute;
+import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
@@ -26,9 +27,12 @@ public class BarrierBlock extends Block {
         if (context instanceof EntityCollisionContext entityContext) {
             Entity entity = entityContext.getEntity();
             if (entity instanceof Player player) {
-                double resistance = player.getAttributeValue(attribute.get());
-                if (resistance >= 1.0D) {
-                    return Shapes.empty();
+                AttributeInstance instance = player.getAttribute(attribute.get());
+                if (instance != null) {
+                    double resistance = instance.getValue();
+                    if (resistance >= 1.0D) {
+                        return Shapes.empty();
+                    }
                 }
             }
         }
