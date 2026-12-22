@@ -1,8 +1,7 @@
 package com.fatechaosbarriers;
 
 import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.player.Player;
-import net.minecraftforge.event.entity.EntityAttributeCreationEvent;
+import net.minecraftforge.event.entity.EntityAttributeModificationEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -21,15 +20,13 @@ public class FateChaosBarriersMod {
     }
 
     @SubscribeEvent
-    public static void onAttributeCreation(EntityAttributeCreationEvent event) {
-        event.put(EntityType.PLAYER, Player.createAttributes()
-                .add(ModAttributes.CZERWONA_BARIERA.get(), 0.0D)
-                .add(ModAttributes.ZIELONA_BARIERA.get(), 0.0D)
-                .add(ModAttributes.ZOLTA_BARIERA.get(), 0.0D)
-                .add(ModAttributes.NIEBIESKA_BARIERA.get(), 0.0D)
-                .add(ModAttributes.FIOLETOWA_BARIERA.get(), 0.0D)
-                .add(ModAttributes.BIALA_BARIERA.get(), 0.0D)
-                .add(ModAttributes.CZARNA_BARIERA.get(), 0.0D)
-                .build());
+    public static void onAttributeModification(EntityAttributeModificationEvent event) {
+        event.add(EntityType.PLAYER, ModAttributes.CZERWONA_BARIERA.get());
+        event.add(EntityType.PLAYER, ModAttributes.ZIELONA_BARIERA.get());
+        event.add(EntityType.PLAYER, ModAttributes.ZOLTA_BARIERA.get());
+        event.add(EntityType.PLAYER, ModAttributes.NIEBIESKA_BARIERA.get());
+        event.add(EntityType.PLAYER, ModAttributes.FIOLETOWA_BARIERA.get());
+        event.add(EntityType.PLAYER, ModAttributes.BIALA_BARIERA.get());
+        event.add(EntityType.PLAYER, ModAttributes.CZARNA_BARIERA.get());
     }
 }
